@@ -1,355 +1,355 @@
-                                                         <ns5:SubmitObjectsRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:ns5="urn:oasis:names:tc:ebxml-regrep:xsd:lcm:3.0">
-                                                             <RegistryObjectList xmlns="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0">
-                                                                 <!--##################################################################-->
-                                                                 <!--RegistryPackage-->
-                                                                 <!--##################################################################-->
-                                                                 <ns2:RegistryPackage  xmlns:ns2="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0" id="urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715"  status="urn:oasis:names:tc:ebxml-regrep:StatusType:Approved"  >
-                                                                     <!--===================-->
-                                                                     <!--SubmissionTime-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="submissionTime"> 
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>20261116122140</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--Name-->
-                                                                     <!--===================-->
-                                                                     <ns2:Name>
-                                                                         <ns2:LocalizedString xml:lang="FR" charset="UTF8" value="Carnet de santé de l'enfant - Mesures de l'enfant"/>
-                                                                     </ns2:Name>
-                                                                     <!--===================-->
-                                                                     <!--Description (comments)-->
-                                                                     <!--===================-->
-                                                                     <ns2:Description>
-                                                                         <ns2:LocalizedString xml:lang="FR" charset="UTF8" value=""/>
-                                                                     </ns2:Description>
-                                                                     <!--===================-->
-                                                                     <!--Classification-->
-                                                                     <!--===================-->
-                                                                     <ns2:Classification id = "urn:uuid:81c95aea-bbee-4fb1-839d-303f9aa71998"
-                                                                     classificationNode = "urn:uuid:a54d6aa5-d40d-43f9-88c5-b4633d873bdd"	classifiedObject = "urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715" nodeRepresentation = "" />
-                                                                     <!--===================-->
-                                                                     <!--Author attributes-->
-                                                                     <!--===================-->
-                                                                     <ns2:Classification id= "urn:uuid:a67c4eea-d900-49b6-b486-0d64aa5e67a1" classificationScheme="urn:uuid:a7058bb9-b4e4-4307-ba5b-e3f0ab85e12d" classifiedObject="urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715" nodeRepresentation=""> 
-                                                                     <!--===================-->
-                                                                     <!--AuthorInstitution-->
-                                                                     <!--===================-->
-                                                                         <ns2:Slot name="authorInstitution">
-                                                                             <ns2:ValueList>
-                                                                                 <ns2:Value>Centre de santé du Belvédère^^^^^&amp;1.2.250.1.71.4.2.2&amp;ISO^IDNST^^^2801234567</ns2:Value>
-                                                                             </ns2:ValueList>
-                                                                         </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--AuthorPerson-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="authorPerson">
-                                                                         <ns2:ValueList>
-                                                                         <ns2:Value>801234567897^MULLER^Charles ^^^^^^&amp;1.2.250.1.71.4.2.1&amp;ISO^D^^^IDNPS</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--AuthorSpecialty-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="authorSpecialty">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>G15_10/SM40^Médecin - Pédiatrie (SM)^1.2.250.1.213.1.1.4.5</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     </ns2:Classification>
-                                                                     <!--===================-->
-                                                                     <!--HealthcareFacility-->
-                                                                     <!--===================-->
-                                                                     <ns2:Classification id= "urn:uuid:93dee033-9ca1-43bd-86ec-f913e2f3392e" classificationScheme="urn:uuid:aa543740-bdda-424e-8c96-df4873be8500" classifiedObject="urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715" nodeRepresentation="SA05" >
-                                                                         <ns2:Slot name="codingScheme" >
-                                                                             <ns2:ValueList>
-                                                                                 <ns2:Value>1.2.250.1.71.4.2.4</ns2:Value>
-                                                                             </ns2:ValueList>
-                                                                         </ns2:Slot>
-                                                                         <ns2:Name>
-                                                                             <ns2:LocalizedString xml:lang="FR" charset="UTF8" value="Centre de santé"/>	
-                                                                         </ns2:Name>
-                                                                     </ns2:Classification>
-                                                                     <!--===================-->
-                                                                     <!--PatientId-->
-                                                                     <!--===================-->
-                                                                     <ns2:ExternalIdentifier id="urn:uuid:2cbd2e93-72fb-4de2-89ed-1d2691ec0f13" identificationScheme="urn:uuid:6b5aea1a-874d-4603-a4bc-96a0a7b38446" registryObject="urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715" value="222127505611201^^^&amp;1.2.250.1.213.1.4.8&amp;ISO^NH">
-                                                                         <ns2:Name>
-                                                                             <ns2:LocalizedString value="XDSSubmissionSet.patientId"/>
-                                                                         </ns2:Name>
-                                                                     </ns2:ExternalIdentifier>
-                                                                     <!--===================-->
-                                                                     <!--SourceId-->
-                                                                     <!--===================-->
-                                                                     <ns2:ExternalIdentifier id="urn:uuid:f1e6fbed-4817-4b39-872d-0d44ecd5de1f" identificationScheme="urn:uuid:554ac39e-e3fe-47fe-b233-965d2a147832" registryObject="urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715" value="1.2.250.1.71.4.2.2.2801234567">
-                                                                         <ns2:Name>
-                                                                             <ns2:LocalizedString value="XDSSubmissionSet.sourceId"/>
-                                                                         </ns2:Name>
-                                                                     </ns2:ExternalIdentifier>
-                                                                     <!--===================-->
-                                                                     <!--UniqueId-->
-                                                                     <!--===================-->
-                                                                     <ns2:ExternalIdentifier id="urn:uuid:1a08ed2d-c9d0-4a7d-bd7b-8ceb62236c92" identificationScheme="urn:uuid:96fdda7c-d067-4183-912e-bf5ee74998a8" registryObject="urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715" value="1.2.250.1.213.1.1.1.1.2026.11.16.17948281006720000">
-                                                                         <ns2:Name>
-                                                                             <ns2:LocalizedString value="XDSSubmissionSet.uniqueId"/>
-                                                                         </ns2:Name>
-                                                                     </ns2:ExternalIdentifier>
-                                                                 </ns2:RegistryPackage>
-                                                                 <!-- ################################################################## -->
-                                                                 <!--   Extrinsic object - CDA TempSummaryDocument.xml-->
-                                                                 <!-- ################################################################## -->
-                                                                 <ns2:ExtrinsicObject mimeType="text/xml" objectType="urn:uuid:7edca82f-054d-47f2-a032-9b2a5b5186c1" id="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" xmlns:ns2="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0" status="urn:oasis:names:tc:ebxml-regrep:StatusType:Approved"	>
-                                                                      
-                                                                     <!--==========================================-->
-                                                                     <!--  ExtraMetadata remplacement de document -->
-                                                                     <!--==========================================-->
-                                                                     <ns2:Slot name="urn:action:extraMetadataSlot">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>C</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                      
-                                                                     <!--===================-->
-                                                                     <!--Hash-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="hash">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>E1FE8CAB217ABC2561F6841ABE7CCE022915BF55</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--Size-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="size">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>24358</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--URI-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="URI">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>DOC0001.XML</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--CreationTime-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="creationTime">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>20230106103623</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--LangageCode-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="languageCode">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>fr-FR</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--LegalAuthenticator-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="legalAuthenticator">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>801234567897^MULLER^Charles ^^^^^^&amp;1.2.250.1.71.4.2.1&amp;ISO^D^^^IDNPS</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--ServiceStartTime-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="serviceStartTime">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>20230106103623</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--ServiceStopTime-->
-                                                                     <!--===================-->
-                                                                     <!--===================-->
-                                                                     <!--SourcePatientId-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="sourcePatientId">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>1234567890121^^^&amp;1.2.3.4.5.6.7.8.9.10&amp;ISO^PI</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--SourcePatientInfo-->
-                                                                     <!--===================-->
-                                                                     <ns2:Slot name="sourcePatientInfo">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>PID-5|DECOURCY^Ruth^Ruth Isabelle^^^^L</ns2:Value>
-                                                                             <ns2:Value>PID-5|DECOURCY^Ruth^^^^^D</ns2:Value>
-                                                                             <ns2:Value>PID-7|20221225</ns2:Value>
-                                                                             <ns2:Value>PID-8|F</ns2:Value>
-                                                                             <ns2:Value>PID-11|^^^^^^BDL^^75056</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     <!--===================-->
-                                                                     <!--Name-->
-                                                                     <!--===================-->
-                                                                     <ns2:Name>
-                                                                         <ns2:LocalizedString xml:lang="FR" charset="UTF8"                                                                          value="Carnet de santé de l'enfant - Mesures de l'enfant"/>
-                                                                     </ns2:Name>
-                                                                     <!--===================-->
-                                                                     <!--Description (Comments)-->
-                                                                     <!--===================-->
-                                                                     <ns2:Description>
-                                                                         <ns2:LocalizedString xml:lang="FR" charset="UTF8"                                                                          value=""/>
-                                                                     </ns2:Description>
-                                                                     <!--===================-->
-                                                                     <!--EventCodeList-->
-                                                                     <!--===================-->
-                                                                     <!--  Code -->
-                                                                     <ns2:Classification classificationScheme="urn:uuid:2c6b8cb7-8b2a-4051-b291-b1ae6a575ef4" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" id="urn:uuid:54d893ff-eaf1-4f55-9144-dc49c2d2c664"                                                                       nodeRepresentation="11429006" objectType="urn:oasis:names:tc:ebxml-regrep:ObjectType:RegistryObject:Classification" >
-                                                                         <ns2:Name>
-                                                                             <ns2:LocalizedString xml:lang="FR" charset="UTF8"                                                                              value="consultation"/>
-                                                                         </ns2:Name>
-                                                                     <ns2:Slot name="codingScheme">
-                                                                         <ns2:ValueList>
-                                                                             <ns2:Value>2.16.840.1.113883.6.96</ns2:Value>
-                                                                         </ns2:ValueList>
-                                                                     </ns2:Slot>
-                                                                     </ns2:Classification>
-                                                                     <!--*********************************************************-->
-                                                                     <!--  Authors Attributes -->
-                                                                     <!--*********************************************************-->
-                                                                     <ns2:Classification id="urn:uuid:acda39d1-99ee-4ffc-afe1-18111d5978d8" classificationScheme="urn:uuid:93606bcf-9494-43ec-9b4e-a7748d1a838d" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" nodeRepresentation=""> 
-                                                                         <!--===================-->
-                                                                         <!--AuthorInstitution-->
-                                                                         <!--===================-->
-                                                                         <ns2:Slot name="authorInstitution">
-                                                                             <ns2:ValueList>
-                                                                                 <ns2:Value>Centre de santé du Belvédère^^^^^&amp;1.2.250.1.71.4.2.2&amp;ISO^IDNST^^^2801234567</ns2:Value>
-                                                                             </ns2:ValueList>
-                                                                         </ns2:Slot>
-                                                                         <!--===================-->
-                                                                         <!--AuthorPerson-->
-                                                                         <!--===================-->
-                                                                         <ns2:Slot name="authorPerson">
-                                                                             <ns2:ValueList>
-                                                                             <ns2:Value>801234567897^MULLER^Charles ^^^^^^&amp;1.2.250.1.71.4.2.1&amp;ISO^D^^^IDNPS</ns2:Value>
-                                                                             </ns2:ValueList>
-                                                                         </ns2:Slot>
-                                                                         <!--===================-->
-                                                                         <!--AuthorSpecialty-->
-                                                                         <!--===================-->
-                                                                         <ns2:Slot name="authorSpecialty">
-                                                                             <ns2:ValueList>
-                                                                                 <ns2:Value>G15_10/SM40^Médecin - Pédiatrie (SM)^1.2.250.1.213.1.1.4.5</ns2:Value>
-                                                                             </ns2:ValueList>
-                                                                         </ns2:Slot>
-                                                                         </ns2:Classification>
-                                                                         <!--*********************************************************-->
-                                                                         <!--  Class -->
-                                                                         <!--*********************************************************-->
-                                                                         <!--  -->
-                                                                         <ns2:Classification id="urn:uuid:0708710c-2a69-4c05-867d-f8785dafef6f" classificationScheme="urn:uuid:41a5887f-8865-4c09-adf7-e362475b143a" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" nodeRepresentation="10">
-                                                                             <ns2:Slot name="codingScheme">
-                                                                                 <ns2:ValueList>
-                                                                                     <ns2:Value>1.2.250.1.213.1.1.4.1</ns2:Value>
-                                                                                 </ns2:ValueList>
-                                                                             </ns2:Slot>
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString value="Compte rendu"/>
-                                                                             </ns2:Name>
-                                                                         </ns2:Classification>
-                                                                         <!-- ***************************************************************************-->
-                                                                         <!--     Confidentiality  -->
-                                                                         <!-- ***************************************************************************-->
-                                                                         <ns2:Classification id="urn:uuid:8c183af8-06db-4062-b7b4-61acd25ef1cd" classificationScheme="urn:uuid:f4f85eac-e6cb-4883-b524-f2705394840f" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" nodeRepresentation="N">
-                                                                             <ns2:Slot name="codingScheme">
-                                                                                 <ns2:ValueList>
-                                                                                     <ns2:Value>2.16.840.1.113883.5.25</ns2:Value>
-                                                                                 </ns2:ValueList>
-                                                                             </ns2:Slot>
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString value="Normal"/>
-                                                                             </ns2:Name>
-                                                                         </ns2:Classification>
-                                                                         <!--***********************************-->
-                                                                         <!--  Format -->
-                                                                         <!--***********************************-->
-                                                                         <ns2:Classification id="urn:uuid:c7bc6117-0066-42a5-9134-c6a52ee2c2e6" classificationScheme="urn:uuid:a09d5840-386c-46f2-b5ad-9c3699a4309d" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" nodeRepresentation="urn:ans:ci-sis:cse-mde:2023"> 
-                                                                             <ns2:Slot name="codingScheme">
-                                                                                 <ns2:ValueList>
-                                                                                     <ns2:Value>1.2.250.1.213.1.1.4.2.282</ns2:Value>
-                                                                                 </ns2:ValueList>
-                                                                             </ns2:Slot>
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString value="Mesures de signes vitaux"/>
-                                                                             </ns2:Name>
-                                                                         </ns2:Classification>
-                                                                         <!--***********************************-->
-                                                                         <!--  HealthcareFacility -->
-                                                                         <!--***********************************-->
-                                                                         <ns2:Classification id="urn:uuid:ae066449-df41-43a4-b992-27a8355caefc" classificationScheme="urn:uuid:f33fb8ac-18af-42cc-ae0e-ed0b0bdb91e1" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" nodeRepresentation="SA05">
-                                                                             <ns2:Slot name="codingScheme">
-                                                                                 <ns2:ValueList>
-                                                                                     <ns2:Value>1.2.250.1.71.4.2.4</ns2:Value>
-                                                                                 </ns2:ValueList>
-                                                                             </ns2:Slot>
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString value="Centre de santé"/>
-                                                                             </ns2:Name>
-                                                                         </ns2:Classification>
-                                                                         <!--********************************-->
-                                                                         <!--  Practice Settings -->
-                                                                         <!--********************************-->
-                                                                         <ns2:Classification id="urn:uuid:3779265d-fb14-42bb-adf7-6245580ce847" classificationScheme="urn:uuid:cccf5598-8b07-4b77-a05e-ae952c785ead" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" nodeRepresentation="ETABLISSEMENT">
-                                                                             <ns2:Slot name="codingScheme">
-                                                                                 <ns2:ValueList>
-                                                                                     <ns2:Value>1.2.250.1.213.1.1.4.9</ns2:Value>
-                                                                                 </ns2:ValueList>
-                                                                             </ns2:Slot>
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString  xml:lang="FR" charset="UTF8"  value="Etablissement de santé"   />
-                                                                             </ns2:Name>
-                                                                         </ns2:Classification>
-                                                                         <!--********************************-->
-                                                                         <!--  Type -->
-                                                                         <!--********************************-->
-                                                                         <ns2:Classification id="urn:uuid:5a592ce8-da34-4c95-8d63-d29fcf817690" classificationScheme="urn:uuid:f0306f51-975f-434e-a61c-c59651d33983" classifiedObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" nodeRepresentation="29274-8">
-                                                                             <ns2:Slot name="codingScheme">
-                                                                                 <ns2:ValueList>
-                                                                                     <ns2:Value>2.16.840.1.113883.6.1</ns2:Value>
-                                                                                 </ns2:ValueList>
-                                                                             </ns2:Slot>
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString  xml:lang="FR" charset="UTF8"  value="Mesures de signes vitaux"   />
-                                                                             </ns2:Name>
-                                                                         </ns2:Classification>
-                                                                         <!--********************************-->
-                                                                         <!--  PatientId (FICHE) -->
-                                                                         <!--********************************-->
-                                                                         <ns2:ExternalIdentifier id="urn:uuid:e989e712-72b0-4e25-b788-a4f75cca8c45" identificationScheme="urn:uuid:58a6f841-87b3-4a3e-92fd-a8ffeff98427" registryObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" value="222127505611201^^^&amp;1.2.250.1.213.1.4.8&amp;ISO^NH">
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString value="XDSDocumentEntry.patientId"/>
-                                                                             </ns2:Name>
-                                                                         </ns2:ExternalIdentifier>
-                                                                         <!--********************************-->
-                                                                         <!--  UniqueId -->
-                                                                         <!--********************************-->
-                                                                         <ns2:ExternalIdentifier id="urn:uuid:6b7348a1-d2f1-46e9-930f-21a25413fe5f" identificationScheme="urn:uuid:2e82c1f6-a085-4c72-9da3-8640a32e42ab" registryObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17" value="1.2.250.1.213.1.1.1.5.2023.1.1">
-                                                                             <ns2:Name>
-                                                                                 <ns2:LocalizedString xml:lang="FR" charset="UTF8"  value="XDSDocumentEntry.uniqueId"/>
-                                                                             </ns2:Name>
-                                                                         </ns2:ExternalIdentifier>
-                                                                     </ns2:ExtrinsicObject>
-                                                                     <!--*****************************************-->
-                                                                     <!--*            ASSOCIATIONS -->
-                                                                     <!--*****************************************-->
-                                                                     <ns2:Association id="urn:uuid:fa4e2cee-d509-4ddb-9167-49d3ba1f172a" objectType="Original" associationType="urn:oasis:names:tc:ebxml-regrep:AssociationType:HasMember"                                                                       sourceObject="urn:uuid:a1a2d841-f222-4ec9-8ff1-200e15478715" targetObject="urn:uuid:bffcb75b-94ad-4b00-b873-e83bbf7a3b17"  xmlns:ns2="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0"  >
-                                                                         <ns2:Slot name="SubmissionSetStatus">
-                                                                             <ns2:ValueList>
-                                                                                 <ns2:Value>Original</ns2:Value>
-                                                                             </ns2:ValueList>
-                                                                         </ns2:Slot>
-                                                                     </ns2:Association>
-                                                             </RegistryObjectList>
-                                                         </ns5:SubmitObjectsRequest>
+ <ns5:SubmitObjectsRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:ns5="urn:oasis:names:tc:ebxml-regrep:xsd:lcm:3.0">
+     <RegistryObjectList xmlns="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0">
+         <!--##################################################################-->
+         <!--RegistryPackage-->
+         <!--##################################################################-->
+         <ns2:RegistryPackage  xmlns:ns2="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0" id="urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b"  status="urn:oasis:names:tc:ebxml-regrep:StatusType:Approved"  >
+             <!--===================-->
+             <!--SubmissionTime-->
+             <!--===================-->
+             <ns2:Slot name="submissionTime"> 
+                 <ns2:ValueList>
+                     <ns2:Value>20261208112310</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--Name-->
+             <!--===================-->
+             <ns2:Name>
+                 <ns2:LocalizedString xml:lang="FR" charset="UTF8" value="Carnet de santé de l'enfant - Mesures de l'enfant"/>
+             </ns2:Name>
+             <!--===================-->
+             <!--Description (comments)-->
+             <!--===================-->
+             <ns2:Description>
+                 <ns2:LocalizedString xml:lang="FR" charset="UTF8" value=""/>
+             </ns2:Description>
+             <!--===================-->
+             <!--Classification-->
+             <!--===================-->
+             <ns2:Classification id = "urn:uuid:e395b63b-c650-4df2-b0ae-d08fac68b356"
+             classificationNode = "urn:uuid:a54d6aa5-d40d-43f9-88c5-b4633d873bdd"	classifiedObject = "urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b" nodeRepresentation = "" />
+             <!--===================-->
+             <!--Author attributes-->
+             <!--===================-->
+             <ns2:Classification id= "urn:uuid:5c143c40-9af1-4b9b-b434-6c2f7c99c704" classificationScheme="urn:uuid:a7058bb9-b4e4-4307-ba5b-e3f0ab85e12d" classifiedObject="urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b" nodeRepresentation=""> 
+             <!--===================-->
+             <!--AuthorInstitution-->
+             <!--===================-->
+                 <ns2:Slot name="authorInstitution">
+                     <ns2:ValueList>
+                         <ns2:Value>Centre de santé du Belvédère^^^^^&amp;1.2.250.1.71.4.2.2&amp;ISO^IDNST^^^2801234567</ns2:Value>
+                     </ns2:ValueList>
+                 </ns2:Slot>
+             <!--===================-->
+             <!--AuthorPerson-->
+             <!--===================-->
+             <ns2:Slot name="authorPerson">
+                 <ns2:ValueList>
+                 <ns2:Value>801234567897^MULLER^Charles ^^^^^^&amp;1.2.250.1.71.4.2.1&amp;ISO^D^^^IDNPS</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--AuthorSpecialty-->
+             <!--===================-->
+             <ns2:Slot name="authorSpecialty">
+                 <ns2:ValueList>
+                     <ns2:Value>G15_10/SM40^Médecin - Pédiatrie (SM)^1.2.250.1.213.1.1.4.5</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             </ns2:Classification>
+             <!--===================-->
+             <!--HealthcareFacility-->
+             <!--===================-->
+             <ns2:Classification id= "urn:uuid:93bd88d8-7063-4bdd-b17a-d2eae2cbb980" classificationScheme="urn:uuid:aa543740-bdda-424e-8c96-df4873be8500" classifiedObject="urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b" nodeRepresentation="SA05" >
+                 <ns2:Slot name="codingScheme" >
+                     <ns2:ValueList>
+                         <ns2:Value>1.2.250.1.71.4.2.4</ns2:Value>
+                     </ns2:ValueList>
+                 </ns2:Slot>
+                 <ns2:Name>
+                     <ns2:LocalizedString xml:lang="FR" charset="UTF8" value="Centre de santé"/>	
+                 </ns2:Name>
+             </ns2:Classification>
+             <!--===================-->
+             <!--PatientId-->
+             <!--===================-->
+             <ns2:ExternalIdentifier id="urn:uuid:86ad935c-1246-4e7f-b847-9b1ba865c143" identificationScheme="urn:uuid:6b5aea1a-874d-4603-a4bc-96a0a7b38446" registryObject="urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b" value="222127505611201^^^&amp;1.2.250.1.213.1.4.8&amp;ISO^NH">
+                 <ns2:Name>
+                     <ns2:LocalizedString value="XDSSubmissionSet.patientId"/>
+                 </ns2:Name>
+             </ns2:ExternalIdentifier>
+             <!--===================-->
+             <!--SourceId-->
+             <!--===================-->
+             <ns2:ExternalIdentifier id="urn:uuid:19040f8d-e1ab-4a58-83f3-86536a810f76" identificationScheme="urn:uuid:554ac39e-e3fe-47fe-b233-965d2a147832" registryObject="urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b" value="1.2.250.1.71.4.2.2.2801234567">
+                 <ns2:Name>
+                     <ns2:LocalizedString value="XDSSubmissionSet.sourceId"/>
+                 </ns2:Name>
+             </ns2:ExternalIdentifier>
+             <!--===================-->
+             <!--UniqueId-->
+             <!--===================-->
+             <ns2:ExternalIdentifier id="urn:uuid:b38d7f00-33ca-448a-978a-3a08539c3f3f" identificationScheme="urn:uuid:96fdda7c-d067-4183-912e-bf5ee74998a8" registryObject="urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b" value="1.2.250.1.213.1.1.1.1.2026.12.8.17967253907090000">
+                 <ns2:Name>
+                     <ns2:LocalizedString value="XDSSubmissionSet.uniqueId"/>
+                 </ns2:Name>
+             </ns2:ExternalIdentifier>
+         </ns2:RegistryPackage>
+         <!-- ################################################################## -->
+         <!--   Extrinsic object - CDA TempSummaryDocument.xml-->
+         <!-- ################################################################## -->
+         <ns2:ExtrinsicObject mimeType="text/xml" objectType="urn:uuid:7edca82f-054d-47f2-a032-9b2a5b5186c1" id="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" xmlns:ns2="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0" status="urn:oasis:names:tc:ebxml-regrep:StatusType:Approved"	>
+              
+             <!--==========================================-->
+             <!--  ExtraMetadata remplacement de document -->
+             <!--==========================================-->
+             <ns2:Slot name="urn:action:extraMetadataSlot">
+                 <ns2:ValueList>
+                     <ns2:Value>C</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+              
+             <!--===================-->
+             <!--Hash-->
+             <!--===================-->
+             <ns2:Slot name="hash">
+                 <ns2:ValueList>
+                     <ns2:Value>E54E5434A0176AEBF8487AB5E47AAD287C697F1F</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--Size-->
+             <!--===================-->
+             <ns2:Slot name="size">
+                 <ns2:ValueList>
+                     <ns2:Value>24355</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--URI-->
+             <!--===================-->
+             <ns2:Slot name="URI">
+                 <ns2:ValueList>
+                     <ns2:Value>DOC0001.XML</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--CreationTime-->
+             <!--===================-->
+             <ns2:Slot name="creationTime">
+                 <ns2:ValueList>
+                     <ns2:Value>20230106103623</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--LangageCode-->
+             <!--===================-->
+             <ns2:Slot name="languageCode">
+                 <ns2:ValueList>
+                     <ns2:Value>fr-FR</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--LegalAuthenticator-->
+             <!--===================-->
+             <ns2:Slot name="legalAuthenticator">
+                 <ns2:ValueList>
+                     <ns2:Value>801234567897^MULLER^Charles ^^^^^^&amp;1.2.250.1.71.4.2.1&amp;ISO^D^^^IDNPS</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--ServiceStartTime-->
+             <!--===================-->
+             <ns2:Slot name="serviceStartTime">
+                 <ns2:ValueList>
+                     <ns2:Value>20230106103623</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--ServiceStopTime-->
+             <!--===================-->
+             <!--===================-->
+             <!--SourcePatientId-->
+             <!--===================-->
+             <ns2:Slot name="sourcePatientId">
+                 <ns2:ValueList>
+                     <ns2:Value>1234567890121^^^&amp;1.2.3.4.5.6.7.8.9.10&amp;ISO^PI</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--SourcePatientInfo-->
+             <!--===================-->
+             <ns2:Slot name="sourcePatientInfo">
+                 <ns2:ValueList>
+                     <ns2:Value>PID-5|DECOURCY^Ruth^Ruth Isabelle^^^^L</ns2:Value>
+                     <ns2:Value>PID-5|DECOURCY^Ruth^^^^^D</ns2:Value>
+                     <ns2:Value>PID-7|20221225</ns2:Value>
+                     <ns2:Value>PID-8|F</ns2:Value>
+                     <ns2:Value>PID-11|^^^^^^BDL^^75056</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             <!--===================-->
+             <!--Name-->
+             <!--===================-->
+             <ns2:Name>
+                 <ns2:LocalizedString xml:lang="FR" charset="UTF8"                  value="Carnet de santé de l'enfant - Mesures de l'enfant"/>
+             </ns2:Name>
+             <!--===================-->
+             <!--Description (Comments)-->
+             <!--===================-->
+             <ns2:Description>
+                 <ns2:LocalizedString xml:lang="FR" charset="UTF8"                  value=""/>
+             </ns2:Description>
+             <!--===================-->
+             <!--EventCodeList-->
+             <!--===================-->
+             <!--  Code -->
+             <ns2:Classification classificationScheme="urn:uuid:2c6b8cb7-8b2a-4051-b291-b1ae6a575ef4" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" id="urn:uuid:c1f68759-9891-4f8a-b1c2-091feb3db28f"               nodeRepresentation="11429006" objectType="urn:oasis:names:tc:ebxml-regrep:ObjectType:RegistryObject:Classification" >
+                 <ns2:Name>
+                     <ns2:LocalizedString xml:lang="FR" charset="UTF8"                      value="consultation"/>
+                 </ns2:Name>
+             <ns2:Slot name="codingScheme">
+                 <ns2:ValueList>
+                     <ns2:Value>2.16.840.1.113883.6.96</ns2:Value>
+                 </ns2:ValueList>
+             </ns2:Slot>
+             </ns2:Classification>
+             <!--*********************************************************-->
+             <!--  Authors Attributes -->
+             <!--*********************************************************-->
+             <ns2:Classification id="urn:uuid:fdf6c48c-5192-4019-8d3c-b329cfa3a234" classificationScheme="urn:uuid:93606bcf-9494-43ec-9b4e-a7748d1a838d" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" nodeRepresentation=""> 
+                 <!--===================-->
+                 <!--AuthorInstitution-->
+                 <!--===================-->
+                 <ns2:Slot name="authorInstitution">
+                     <ns2:ValueList>
+                         <ns2:Value>Centre de santé du Belvédère^^^^^&amp;1.2.250.1.71.4.2.2&amp;ISO^IDNST^^^2801234567</ns2:Value>
+                     </ns2:ValueList>
+                 </ns2:Slot>
+                 <!--===================-->
+                 <!--AuthorPerson-->
+                 <!--===================-->
+                 <ns2:Slot name="authorPerson">
+                     <ns2:ValueList>
+                     <ns2:Value>801234567897^MULLER^Charles ^^^^^^&amp;1.2.250.1.71.4.2.1&amp;ISO^D^^^IDNPS</ns2:Value>
+                     </ns2:ValueList>
+                 </ns2:Slot>
+                 <!--===================-->
+                 <!--AuthorSpecialty-->
+                 <!--===================-->
+                 <ns2:Slot name="authorSpecialty">
+                     <ns2:ValueList>
+                         <ns2:Value>G15_10/SM40^Médecin - Pédiatrie (SM)^1.2.250.1.213.1.1.4.5</ns2:Value>
+                     </ns2:ValueList>
+                 </ns2:Slot>
+                 </ns2:Classification>
+                 <!--*********************************************************-->
+                 <!--  Class -->
+                 <!--*********************************************************-->
+                 <!--  -->
+                 <ns2:Classification id="urn:uuid:ef963df2-790e-4cad-8125-eee4f7922003" classificationScheme="urn:uuid:41a5887f-8865-4c09-adf7-e362475b143a" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" nodeRepresentation="10">
+                     <ns2:Slot name="codingScheme">
+                         <ns2:ValueList>
+                             <ns2:Value>1.2.250.1.213.1.1.4.1</ns2:Value>
+                         </ns2:ValueList>
+                     </ns2:Slot>
+                     <ns2:Name>
+                         <ns2:LocalizedString value="Compte rendu"/>
+                     </ns2:Name>
+                 </ns2:Classification>
+                 <!-- ***************************************************************************-->
+                 <!--     Confidentiality  -->
+                 <!-- ***************************************************************************-->
+                 <ns2:Classification id="urn:uuid:406c0626-e9c7-4142-a7eb-852fd0668beb" classificationScheme="urn:uuid:f4f85eac-e6cb-4883-b524-f2705394840f" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" nodeRepresentation="N">
+                     <ns2:Slot name="codingScheme">
+                         <ns2:ValueList>
+                             <ns2:Value>2.16.840.1.113883.5.25</ns2:Value>
+                         </ns2:ValueList>
+                     </ns2:Slot>
+                     <ns2:Name>
+                         <ns2:LocalizedString value="Normal"/>
+                     </ns2:Name>
+                 </ns2:Classification>
+                 <!--***********************************-->
+                 <!--  Format -->
+                 <!--***********************************-->
+                 <ns2:Classification id="urn:uuid:18442404-bb96-4a74-b0d2-f47205d93b17" classificationScheme="urn:uuid:a09d5840-386c-46f2-b5ad-9c3699a4309d" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" nodeRepresentation="urn:ans:ci-sis:cse-mde:2023"> 
+                     <ns2:Slot name="codingScheme">
+                         <ns2:ValueList>
+                             <ns2:Value>1.2.250.1.213.1.1.4.2.282</ns2:Value>
+                         </ns2:ValueList>
+                     </ns2:Slot>
+                     <ns2:Name>
+                         <ns2:LocalizedString value="Mesures de signes vitaux"/>
+                     </ns2:Name>
+                 </ns2:Classification>
+                 <!--***********************************-->
+                 <!--  HealthcareFacility -->
+                 <!--***********************************-->
+                 <ns2:Classification id="urn:uuid:23888e20-2bfa-4655-a264-edf8fa6f3ebe" classificationScheme="urn:uuid:f33fb8ac-18af-42cc-ae0e-ed0b0bdb91e1" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" nodeRepresentation="SA05">
+                     <ns2:Slot name="codingScheme">
+                         <ns2:ValueList>
+                             <ns2:Value>1.2.250.1.71.4.2.4</ns2:Value>
+                         </ns2:ValueList>
+                     </ns2:Slot>
+                     <ns2:Name>
+                         <ns2:LocalizedString value="Centre de santé"/>
+                     </ns2:Name>
+                 </ns2:Classification>
+                 <!--********************************-->
+                 <!--  Practice Settings -->
+                 <!--********************************-->
+                 <ns2:Classification id="urn:uuid:d9111142-3093-4a96-ab23-214460cf58be" classificationScheme="urn:uuid:cccf5598-8b07-4b77-a05e-ae952c785ead" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" nodeRepresentation="ETABLISSEMENT">
+                     <ns2:Slot name="codingScheme">
+                         <ns2:ValueList>
+                             <ns2:Value>1.2.250.1.213.1.1.4.9</ns2:Value>
+                         </ns2:ValueList>
+                     </ns2:Slot>
+                     <ns2:Name>
+                         <ns2:LocalizedString  xml:lang="FR" charset="UTF8"  value="Etablissement de santé"   />
+                     </ns2:Name>
+                 </ns2:Classification>
+                 <!--********************************-->
+                 <!--  Type -->
+                 <!--********************************-->
+                 <ns2:Classification id="urn:uuid:246235ff-76cf-4c08-abad-ce2a9287c4fc" classificationScheme="urn:uuid:f0306f51-975f-434e-a61c-c59651d33983" classifiedObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" nodeRepresentation="29274-8">
+                     <ns2:Slot name="codingScheme">
+                         <ns2:ValueList>
+                             <ns2:Value>2.16.840.1.113883.6.1</ns2:Value>
+                         </ns2:ValueList>
+                     </ns2:Slot>
+                     <ns2:Name>
+                         <ns2:LocalizedString  xml:lang="FR" charset="UTF8"  value="Mesures de signes vitaux"   />
+                     </ns2:Name>
+                 </ns2:Classification>
+                 <!--********************************-->
+                 <!--  PatientId (FICHE) -->
+                 <!--********************************-->
+                 <ns2:ExternalIdentifier id="urn:uuid:862e6d72-1974-479d-95c8-03111624e91e" identificationScheme="urn:uuid:58a6f841-87b3-4a3e-92fd-a8ffeff98427" registryObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" value="222127505611201^^^&amp;1.2.250.1.213.1.4.8&amp;ISO^NH">
+                     <ns2:Name>
+                         <ns2:LocalizedString value="XDSDocumentEntry.patientId"/>
+                     </ns2:Name>
+                 </ns2:ExternalIdentifier>
+                 <!--********************************-->
+                 <!--  UniqueId -->
+                 <!--********************************-->
+                 <ns2:ExternalIdentifier id="urn:uuid:39c4e4eb-9a84-412a-a88e-9a9a2985aa3c" identificationScheme="urn:uuid:2e82c1f6-a085-4c72-9da3-8640a32e42ab" registryObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5" value="1.2.250.1.213.1.1.1.5.2023.1.1">
+                     <ns2:Name>
+                         <ns2:LocalizedString xml:lang="FR" charset="UTF8"  value="XDSDocumentEntry.uniqueId"/>
+                     </ns2:Name>
+                 </ns2:ExternalIdentifier>
+             </ns2:ExtrinsicObject>
+             <!--*****************************************-->
+             <!--*            ASSOCIATIONS -->
+             <!--*****************************************-->
+             <ns2:Association id="urn:uuid:049ad2c0-0167-454b-8703-75c12551151d" objectType="Original" associationType="urn:oasis:names:tc:ebxml-regrep:AssociationType:HasMember"               sourceObject="urn:uuid:3fcb0d76-12be-4152-bb4b-f780d2b1ff6b" targetObject="urn:uuid:034696fe-3435-41d6-9971-d87523c07cc5"  xmlns:ns2="urn:oasis:names:tc:ebxml-regrep:xsd:rim:3.0"  >
+                 <ns2:Slot name="SubmissionSetStatus">
+                     <ns2:ValueList>
+                         <ns2:Value>Original</ns2:Value>
+                     </ns2:ValueList>
+                 </ns2:Slot>
+             </ns2:Association>
+     </RegistryObjectList>
+ </ns5:SubmitObjectsRequest>
 
